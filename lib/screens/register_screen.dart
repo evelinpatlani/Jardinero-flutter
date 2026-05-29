@@ -106,7 +106,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
 
               // Nivel de experiencia
               DropdownButtonFormField<String>(
-                value: _selectedLevel,
+                initialValue: _selectedLevel,
                 decoration: InputDecoration(
                   labelText: 'Nivel de experiencia',
                   prefixIcon: const Icon(Icons.grass),
